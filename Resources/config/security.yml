@@ -1,0 +1,8 @@
+parameters:
+    propel.security.user.provider.class: "Propel\\Bundle\\PropelBundle\\Security\\User\\PropelUserProvider"
+
+services:
+    propel.security.user.provider:
+        class: "%propel.security.user.provider.class%"
+        public: false
+        abstract: true

@@ -1,26 +1,38 @@
 {
     "name": "skyfox/propel-bundle",
     "description": "Integration of Propel in Symfony",
-    "keywords": ["propel", "orm", "persistence"],
+    "keywords": [
+        "propel",
+        "orm",
+        "persistence"
+    ],
     "type": "symfony-bundle",
     "license": "MIT",
-    "authors": [{
-        "name": "William Durand",
-        "email": "william.durand1@gmail.com"
-    }],
+    "authors": [
+        {
+            "name": "William Durand",
+            "email": "william.durand1@gmail.com"
+        }
+    ],
     "autoload": {
-        "psr-4": { "Propel\\Bundle\\PropelBundle\\": "" },
-        "classmap": ["AppBundle.php"],
-        "exclude-from-classmap": [ "Tests/" ]
+        "psr-4": {
+            "Propel\\Bundle\\PropelBundle\\": ""
+        },
+        "classmap": [
+            "AppBundle.php"
+        ],
+        "exclude-from-classmap": [
+            "Tests/"
+        ]
     },
     "require": {
         "php": ">=8.0.2",
         "propel/propel": "2.0.0-beta2||2.0.0-beta3||2.0.0-beta4||^2.0.0",
-        "symfony/console": "^6.0||^7.0",
-        "symfony/dependency-injection": "^6.0||^7.0",
-        "symfony/framework-bundle": "^6.0||^7.0",
-        "symfony/security-bundle": "^6.0||^7.0",
-        "symfony/yaml": "^6.0||^7.0"
+        "symfony/console": "^6.0||^7.0||^8.0",
+        "symfony/dependency-injection": "^6.0||^7.0||^8.0",
+        "symfony/framework-bundle": "^6.0||^7.0||^8.0",
+        "symfony/security-bundle": "^6.0||^7.0||^8.0",
+        "symfony/yaml": "^6.0||^7.0||^8.0"
     },
     "require-dev": {
         "ext-json": "*",
@@ -42,8 +54,6 @@
             "phpstan/extension-installer": true
         }
     },
-    "extra": {
-    },
-    "scripts": {
-    }
+    "extra": {},
+    "scripts": {}
 }

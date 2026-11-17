@@ -1,0 +1,8 @@
+parameters:
+    propel.converter.propel.class: "Propel\\Bundle\\PropelBundle\\Request\\ParamConverter\\PropelParamConverter"
+
+services:
+    propel.converter.propel.orm:
+        class: "%propel.converter.propel.class%"
+        tags:
+            - { name: "request.param_converter", converter: "propel", priority: 1 }
